@@ -1,0 +1,162 @@
+/* create.css */
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7fc;
+  color: #333;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  background-color: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #bbdefb;
+}
+
+/* Main container */
+main {
+  max-width: 850px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px 35px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+  text-align: center;
+  color: #0d47a1;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #0d47a1;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Form Styling */
+form fieldset {
+  border: 2px solid #0d47a1;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  padding: 20px 25px;
+  background-color: #f9fbff;
+}
+
+form legend {
+  font-weight: bold;
+  color: #0d47a1;
+  font-size: 1.1rem;
+  padding: 0 10px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+  color: #222;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 4px;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #0d47a1;
+  box-shadow: 0 0 5px rgba(13, 71, 161, 0.3);
+}
+
+/* Button */
+form button {
+  display: block;
+  width: 100%;
+  background-color: #0d47a1;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background-color: #1565c0;
+  transform: translateY(-1px);
+}
+
+/* Preview Section */
+#preview {
+  background-color: #f1f6fd;
+  border-left: 5px solid #0d47a1;
+  padding: 20px 25px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+#preview h3 {
+  color: #0d47a1;
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+#preview p {
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+#preview strong {
+  color: #0d47a1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #0d47a1;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  border-top: 3px solid #0d47a1;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}

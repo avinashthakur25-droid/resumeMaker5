@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CVCraft — Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+  <script src="signup.js"></script>
+
+</head>
+<body>
+  <header>
+    <h1>CVCraft</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Create an Account</h2>
+    <form id="signupForm">
+      <label>Full Name: <input type="text" name="fullName" required></label><br>
+      <label>Email: <input type="email" name="email" required></label><br>
+      <label>Password: <input type="password" id="password" name="password" required minlength="6"></label><br>
+      <label>Confirm Password: <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6"></label><br>
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <script>
+      document.getElementById('signupForm').addEventListener('submit', e => {
+        e.preventDefault();
+
+        const password = document.getElementById('password').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+
+        // Check if passwords match
+        if (password !== confirmPassword) {
+          alert('Passwords do not match. Please re-enter.');
+          return;
+        }
+
+        // Check if password is strong enough
+        if (password.length < 6) {
+          alert('Password must be at least 6 characters long.');
+          return;
+        }
+
+        alert('Signup successful (demo). Redirecting to login...');
+        window.location.href = 'login.html';
+      });
+    </script>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CVCraft</p>
+  </footer>
+</body>
+</html>

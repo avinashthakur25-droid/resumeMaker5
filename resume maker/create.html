@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CVCraft — Create Resume</title>
+  <link rel="stylesheet" href="create.css">
+   <script src="create.js"></script>
+</head>
+<body>
+  <header>
+    <h1>CVCraft</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="templates.html">Templates</a>
+      <a href="signup.html">Sign up</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Create Your Resume</h2>
+    <form id="resumeForm">
+      <!-- Personal Details -->
+      <fieldset>
+        <legend>Personal Details</legend>
+        <label>Full Name: <input type="text" name="fullName" required></label><br>
+        <label>Email: <input type="email" name="email" required></label><br>
+        <label>Phone: <input type="tel" name="phone"></label><br>
+        <label>Address: <input type="text" name="address"></label>
+      </fieldset>
+
+      <!-- Education Qualification -->
+      <fieldset>
+        <legend>Education Qualification</legend>
+
+        <!-- 10th -->
+        <h4>10th / Secondary School</h4>
+        <label>School Name: <input type="text" name="tenthSchool"></label><br>
+        <label>Board: <input type="text" name="tenthBoard"></label><br>
+        <label>Passing Year: <input type="text" name="tenthYear"></label><br>
+        <label>Percentage / Grade: <input type="text" name="tenthGrade"></label><br><br>
+
+        <!-- 12th -->
+        <h4>12th / Higher Secondary</h4>
+        <label>School / College Name: <input type="text" name="twelfthSchool"></label><br>
+        <label>Board: <input type="text" name="twelfthBoard"></label><br>
+        <label>Passing Year: <input type="text" name="twelfthYear"></label><br>
+        <label>Percentage / Grade: <input type="text" name="twelfthGrade"></label><br><br>
+
+        <!-- Graduation -->
+        <h4>Graduation / Degree</h4>
+        <label>College / University Name: <input type="text" name="gradCollege"></label><br>
+        <label>University: <input type="text" name="gradUniversity"></label><br>
+        <label>Passing Year: <input type="text" name="gradYear"></label><br>
+        <label>Percentage / Grade: <input type="text" name="gradGrade"></label>
+      </fieldset>
+
+      <!-- Experience -->
+      <fieldset>
+        <legend>Experience</legend>
+        <label>Job Title: <input type="text" name="jobTitle"></label><br>
+        <label>Company: <input type="text" name="company"></label><br>
+        <label>Duration: <input type="text" name="duration"></label><br>
+        <label>Details: <textarea name="jobDetails" rows="3"></textarea></label>
+      </fieldset>
+
+      <!-- Skills -->
+      <fieldset>
+        <legend>Skills</legend>
+        <label>Skills (comma separated): <input type="text" name="skills"></label>
+      </fieldset>
+
+      <button type="submit">Preview</button>
+    </form>
+
+    <div id="preview" style="margin-top:24px;"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 CVCraft</p>
+  </footer>
+</body>
+</html>
